@@ -26,6 +26,8 @@ The `.kicad_pcb` must be in the same folder as the `.xml` file, and with the sam
 Or, double click the `stickerbom.py` file from your eeeschema BOM manager when 
 adding a new plugin. Change the end of the command line from `.bom` to `.pdf`, and you're all set.
 
+Each part in your BOM should have a custom field like "Farnell":"12345678". You can specify which custom field names are to be treated as suppliers and output at the top of the script, in case you just want to output for one supplier or need to exclude other custom fields. By default this is set to Farnell, RS, and DigiKey.
+
 It's set up for Avery L7164 labels at the moment, but you can change this very easily in the settings at the top of the script. I recommend using reasonably large labels so you can clearly see the drawing!
 
 ### Bugs/Issues
