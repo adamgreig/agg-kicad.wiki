@@ -24,8 +24,9 @@ The `.kicad_pcb` must be in the same folder as the `.xml` file, and with the sam
 `python scripts/stickerbom.py /path/to/project.xml bom.pdf`
 
 Or, double click the `stickerbom.py` file from your eeeschema BOM manager when 
-adding a new plugin. Change the command line to output a `.pdf`, and you're all 
-set.
+adding a new plugin. Change the end of the command line from `.bom` to `.pdf`, and you're all set.
+
+It's set up for Avery L7164 labels at the moment, but you can change this very easily in the settings at the top of the script. I recommend using reasonably large labels so you can clearly see the drawing!
 
 ### Bugs/Issues
 
