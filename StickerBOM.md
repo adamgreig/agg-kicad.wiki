@@ -1,6 +1,6 @@
 StickerBOM is a KiCAD BOM exporter designed for people stuffing boards by hand. It generates a PDF for printable sticky labels, where each label reflects one BOM line from a supplier. You then stick these labels on the bags from your supplier, and they tell you where things go.
 
-[[images/stickerbom_example.png]](files/smdboard.pdf)
+[![Example Label](images/stickerbom_example.png)](files/smdboard.pdf)
 
 It does so by creating a drawing of your PCB, with the relevant parts highlighted. This works best if your parts have a drawing on F.Fab, but if not, it will render the pads and silkscreen instead, which seems to work well too.
 
