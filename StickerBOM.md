@@ -13,7 +13,7 @@ it will render the pads and silkscreen instead, which seems to work well too.
 
 You need to have supplier fields in your schematic item properties, but 
 hopefully you were doing that anyway. If you are, you might consider 
-`bom2xml.py` in this repository as well, which can generate quick-paste order 
+`xml2bom.py` in this repository as well, which can generate quick-paste order 
 formats for Farnell, DigiKey, and RS, plus it checks for consistency in 
 footprints and order codes, and highlights parts with missing codes or 
 footprints.
