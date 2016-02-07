@@ -11,6 +11,8 @@ It works by creating a drawing of your PCB, with the relevant components
 highlighted. This works best if your parts have a drawing on F.Fab, but if not, 
 it will render the pads and silkscreen instead, which seems to work well too.
 
+[[images/stickerbom_example_2.jpg]]
+
 You need to have supplier fields in your schematic item properties, but 
 hopefully you were doing that anyway. If you are, you might consider 
 `bom2xml.py` in this repository as well, which can generate quick-paste order 
