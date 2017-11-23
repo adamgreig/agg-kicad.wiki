@@ -34,7 +34,6 @@ It's set up for Avery L7164 labels at the moment, but you can change this very e
 
 ### Bugs/Issues
 
-* Doesn't really know about parts going on the bottom side of PCBs yet
 * Doesn't support all possible graphics and pad shapes (just lines and arcs, 
   and rectangle and circular pads, really)
 * Only as good as the data you give it
